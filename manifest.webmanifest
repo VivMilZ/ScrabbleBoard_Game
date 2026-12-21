@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Scrabble Board and Scorekeeper",
+  "short_name": "Scrabble Board",
+  "description": "Mirror your physical Scrabble board, calculate scores, and track players.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e8",
+  "theme_color": "#245c47",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
